@@ -1,0 +1,26 @@
+@font-face { font-family: "Bloc"; src: url("maelstrom_bloc.ttf"); }
+@font-face { font-family: "Pixel"; src: url("maelstrom_pixel.ttf"); }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0b0f24; color: #dfe6ff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; }
+img.cover { width: 100%; display: block; border-radius: 6px; image-rendering: pixelated; }
+h1, h2 { font-family: "Bloc", system-ui, sans-serif; font-weight: normal; letter-spacing: 1px; }
+h1 { color: #8fd6ff; font-size: 28px; margin: 28px 0 8px; }
+h2 { color: #cfa3ff; font-size: 18px; margin: 30px 0 6px; }
+a { color: #8fd6ff; }
+nav { font-family: "Pixel", system-ui, sans-serif; font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+.langs { display: flex; gap: 10px; }
+.langs a, .langs span { display: block; line-height: 0; border: 2px solid transparent; border-radius: 3px; }
+.langs img { width: 36px; height: 24px; object-fit: cover; display: block; border-radius: 2px; }
+.langs span { border-color: #8fd6ff; }
+.langs a { opacity: 0.55; }
+.langs a:hover { opacity: 1; }
+.tag { display: inline-block; background: #250b52; color: #cfa3ff; padding: 2px 10px; border-radius: 4px; font-size: 13px; }
+.small { color: #8d95b8; font-size: 13px; }
+hr { border: 0; border-top: 1px solid #252c52; margin: 36px 0; }
+ul { padding-left: 20px; }
